@@ -1,4 +1,4 @@
 # csky
 
-This repository hosts the dataset and experimental code accompanying our research paper.
+This repository hosts the dataset accompanying our research paper.
 
